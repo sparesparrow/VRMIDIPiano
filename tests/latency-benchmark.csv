@@ -1,0 +1,10 @@
+# Latency benchmark log
+#
+# Append one row per run.
+# `path` values:
+#   ping_rtt    — round-trip across the BT SPP link only
+#   trigger_daw — controller trigger to DAW MIDI input (slow-mo measurement)
+#
+# Fill p50/p95/p99 in milliseconds. Use whole numbers; 0 means "not measured".
+
+date,firmware_ver,unity_build,path,samples,p50_ms,p95_ms,p99_ms,notes

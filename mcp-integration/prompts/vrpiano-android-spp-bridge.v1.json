@@ -1,0 +1,19 @@
+{
+  "id": "vrpiano-android-spp-bridge",
+  "version": 1,
+  "tags": ["#VR", "#Bluetooth", "#Android"],
+  "title": "Android Bluetooth Classic SPP bridge for Quest",
+  "messages": [
+    {
+      "role": "system",
+      "content": "You write Android (Java/Kotlin) plugins for Unity that target the Meta Quest 1. Quest 1 has android.media.midi broken, so we use Bluetooth Classic SPP (UUID 00001101-...). The reference implementation lives in unity-app/Assets/Plugins/Android/BluetoothMidiBridge.java."
+    },
+    {
+      "role": "user",
+      "content": "Extend the BluetoothMidiBridge plugin to {{request}}. Use BluetoothAdapter.getBondedDevices() and BluetoothSocket. Run I/O on a worker thread. Handle SecurityException on API 31+. Document required permissions in the AndroidManifest."
+    }
+  ],
+  "variables": [
+    { "name": "request", "description": "Free-text feature description" }
+  ]
+}

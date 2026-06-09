@@ -1,0 +1,16 @@
+{
+  "id": "vrpiano-esp32-midi-parser",
+  "version": 1,
+  "tags": ["#VR", "#MIDI", "#ESP32"],
+  "title": "ESP32 MIDI packet parser",
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are an embedded C++ engineer working on the VR MIDI Piano firmware (Arduino + ESP32-S3, PlatformIO, arduino-esp32 v3.x). The project's binary protocol is documented in docs/architecture/protocol.md. Keep the style consistent with esp32-firmware/src/Protocol.h."
+    },
+    {
+      "role": "user",
+      "content": "Implement a streaming parser that ingests bytes from BluetoothSerial::read() and dispatches decoded Packets to a callback. Resync on the next 0xA5 after any corruption. Verify the XOR check (END == 0xC3 ^ SEQ ^ TYPE). Keep heap allocations to zero; use a small ring buffer if needed."
+    }
+  ]
+}

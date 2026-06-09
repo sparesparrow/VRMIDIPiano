@@ -1,0 +1,35 @@
+# Build outputs
+.pio/
+build/
+Library/
+Logs/
+Temp/
+obj/
+Build/
+Builds/
+MemoryCaptures/
+
+# Unity meta files for generated assets we don't track
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.userprefs
+
+# Editor
+*.swp
+*.swo
+.idea/
+.vs/
+.vscode/
+
+# Compiled test binaries
+tests/protocol_test
+tests/*.o
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Secrets (Wi-Fi creds for RTP-MIDI, etc.)
+esp32-firmware/src/Secrets.h

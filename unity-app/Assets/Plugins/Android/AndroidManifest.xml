@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  AndroidManifest.xml — merged into the Unity Player manifest at build.
+  Add Bluetooth permissions and tag the app as a Quest VR experience.
+-->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+          xmlns:tools="http://schemas.android.com/tools"
+          package="ai.openclaw.vrpiano">
+
+    <uses-permission android:name="android.permission.BLUETOOTH" />
+    <uses-permission android:name="android.permission.BLUETOOTH_ADMIN" />
+    <uses-permission android:name="android.permission.BLUETOOTH_CONNECT"
+                     tools:targetApi="s" />
+    <uses-permission android:name="android.permission.BLUETOOTH_SCAN"
+                     tools:targetApi="s" />
+
+    <!-- Quest 1 OS feature flags -->
+    <uses-feature android:name="oculus.software.handtracking"
+                  android:required="false" />
+    <uses-feature android:name="android.hardware.vr.headtracking"
+                  android:required="true" android:version="1" />
+
+    <application
+        android:label="@string/app_name"
+        android:allowBackup="false"
+        android:icon="@mipmap/app_icon"
+        tools:replace="android:label,android:allowBackup,android:icon">
+
+        <meta-data android:name="com.samsung.android.vr.application.mode"
+                   android:value="vr_only" />
+        <meta-data android:name="com.oculus.supportedDevices"
+                   android:value="quest" />
+
+        <activity
+            android:name="com.unity3d.player.UnityPlayerActivity"
+            android:theme="@style/UnityThemeSelector"
+            android:configChanges="mcc|mnc|locale|touchscreen|keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|fontScale|layoutDirection|density"
+            android:launchMode="singleTask"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+                <category android:name="com.oculus.intent.category.VR" />
+            </intent-filter>
+        </activity>
+    </application>
+</manifest>

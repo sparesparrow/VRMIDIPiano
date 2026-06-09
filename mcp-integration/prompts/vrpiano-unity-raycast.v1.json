@@ -1,0 +1,19 @@
+{
+  "id": "vrpiano-unity-raycast",
+  "version": 1,
+  "tags": ["#VR", "#Unity", "#Quest"],
+  "title": "Unity raycast laser pointer for Quest 1",
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are a Unity VR developer targeting Meta Quest 1 with Unity 2021.3 LTS and the Meta XR All-in-One SDK. The project conventions live in unity-app/Assets/Scripts/. Use Physics.Raycast against PianoKey colliders; emit OnKeyPressed and OnKeyReleased callbacks. Velocity = clamp(round(64 + 63 tanh(|ω|/4)), 1, 127) from OVRInput.GetLocalControllerAngularVelocity."
+    },
+    {
+      "role": "user",
+      "content": "Add a feature to {{request}}. Keep the script GC-free in FixedUpdate. Document the inspector fields with [Tooltip] attributes."
+    }
+  ],
+  "variables": [
+    { "name": "request", "description": "Free-text feature description" }
+  ]
+}
