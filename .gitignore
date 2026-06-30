@@ -1,0 +1,32 @@
+# Unity generated files
+unity-app/Library/
+unity-app/Temp/
+unity-app/Obj/
+unity-app/Build/
+unity-app/Builds/
+unity-app/Logs/
+unity-app/UserSettings/
+unity-app/.vs/
+unity-app/*.csproj
+unity-app/*.sln
+
+# PlatformIO generated files
+esp32-firmware/.pio/
+esp32-firmware/.vscode/
+
+# Python test cache
+__pycache__/
+.pytest_cache/
+*.pyc
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+*.swp
+
+# Deployment artifacts
+*.apk
+*.aab
+*.bin
+*.elf
+*.map

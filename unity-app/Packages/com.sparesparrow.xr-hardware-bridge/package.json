@@ -1,0 +1,10 @@
+{
+  "name": "com.sparesparrow.xr-hardware-bridge",
+  "version": "0.1.0",
+  "displayName": "XR Hardware Bridge",
+  "description": "Shared Quest-to-ESP32 MIDI/event protocol and UDP transport helpers.",
+  "unity": "2021.3",
+  "author": {
+    "name": "sparesparrow"
+  }
+}
