@@ -1,0 +1,40 @@
+; Engine configuration file.
+; VRMIDIPiano Godot port: OpenXR build for PICO 4 Ultra and Meta Quest.
+
+config_version=5
+
+[application]
+
+config/name="VR MIDI Piano"
+config/description="88-key VR piano that plays a built-in synth and streams 5-byte MIDI frames to the ESP32-S3 bridge over UDP."
+run/main_scene="res://main.tscn"
+config/features=PackedStringArray("4.6", "GL Compatibility")
+config/icon="res://icon.svg"
+
+[display]
+
+window/vsync/vsync_mode=0
+
+[audio]
+
+driver/mix_rate=44100
+driver/output_latency=15
+
+[physics]
+
+common/physics_ticks_per_second=90
+
+[rendering]
+
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+textures/vram_compression/import_etc2_astc=true
+anti_aliasing/quality/msaa_3d=1
+
+[xr]
+
+openxr/enabled=true
+openxr/reference_space=2
+openxr/foveation_level=2
+openxr/foveation_dynamic=true
+shaders/enabled=true
